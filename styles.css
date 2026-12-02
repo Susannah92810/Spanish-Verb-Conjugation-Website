@@ -93,6 +93,15 @@ cursor is hovering over */
     text-align: center;
 }
 
+.otherSources{
+    border: 2px solid black;
+    background-color: #8A7C9D;
+    border-radius: 10px;
+    margin-top: 20px;
+    text-align: center;
+    /*width: 50%;*/
+}
+
 /* parents div element class */
 #ar-parent-container {
     /* Sets grid layout */
@@ -190,4 +199,9 @@ cursor is hovering over */
     height: 350px;
     margin: 20px;
     flex: 1;
+}
+
+a {
+    text-decoration: none;
+    color: navy;
 }
