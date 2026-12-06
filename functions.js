@@ -83,44 +83,369 @@ function practice_problem(){
     let length = infinitiveP.length;
     let stem = infinitiveP.substring(0,length-2);
     let ending = infinitiveP.substring(length-2);
+    let yoPracticeVar = document.getElementById("practice-yo-input").value;
+    let túPracticeVar = document.getElementById("practice-tú-input").value;
+    let élPracticeVar = document.getElementById("practice-él-input").value;
+    let nosPracticeVar = document.getElementById("practice-nos-input").value;
+    let vosPracticeVar = document.getElementById("practice-vos-input").value;
+    let ellosPracticeVar = document.getElementById("practice-ellos-input").value;
     if(ending ==="ar"){
         if(document.getElementById("past-practice").checked){
-            document.getElementById("practice-yo").textContent = "Yo: " +stem + "é";
-            document.getElementById("practice-tú").textContent = "Tú: " +stem + "aste";
-            document.getElementById("practice-él").textContent = "Él: "+stem + "ó";
-            document.getElementById("practice-nos").textContent = "Nosotros/Nosotras: "+stem + "amos";
-            document.getElementById("practice-vos").textContent = "Vosotros/Vosotras: " +stem + "asteis";
-            document.getElementById("practice-ellos").textContent = "Ellos: " +stem + "aron";
+            let yoCheck = stem + "é";
+            let túCheck = stem + "aste";
+            let élCheck = stem + "ó";
+            let nosCheck = stem + "amos";
+            let vosCheck = stem + "asteis";
+            let ellosCheck = stem + "aron";
+
+            if(yoCheck === yoPracticeVar){
+                let x = document.getElementById("practice-yo");
+                x.textContent = "Yo: " + stem + "é";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-yo");
+                x.textContent = "Yo: " + stem + "é";
+                x.style.color = "red";
+                
+
+            }
+            if(túCheck === túPracticeVar){
+                let x = document.getElementById("practice-tú");
+                x.textContent = "Tú: " +stem + "aste";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-tú");
+                x.textContent = "Tú: " +stem + "aste";
+                x.style.color = "red";
+                
+
+            }
+            if(élCheck === élPracticeVar){
+                let x = document.getElementById("practice-él");
+                x.textContent = "Él: "+stem + "ó";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-él");
+                x.textContent = "Él: "+stem + "ó";
+                x.style.color = "red";
+                
+
+            }
+            if(nosCheck === nosPracticeVar){
+                let x = document.getElementById("practice-nos");
+                x.textContent = "Nosotros/Nosotras: "+stem + "amos";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-nos");
+                x.textContent = "Nosotros/Nosotras: "+stem + "amos";
+                x.style.color = "red";
+                
+
+            }
+            if(vosCheck === vosPracticeVar){
+                let x = document.getElementById("practice-vos");
+                x.textContent = "Vosotros/Vosotras: " +stem + "asteis";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-vos");
+                x.textContent = "Vosotros/Vosotras: " +stem + "asteis";
+                x.style.color = "red";
+                
+
+            }
+            if(ellosCheck === ellosPracticeVar){
+                let x = document.getElementById("practice-ellos");
+                x.textContent = "Ellos: " +stem + "aron";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-ellos");
+                x.textContent = "Ellos: " +stem + "aron";
+                x.style.color = "red";
+                
+
+            }
+
 
         }
         else{
-            document.getElementById("practice-yo").textContent = "Yo: " +stem + "o";
-            document.getElementById("practice-tú").textContent = "Tú: " +stem + "as";
-            document.getElementById("practice-él").textContent = "Él: "+stem + "a";
-            document.getElementById("practice-nos").textContent = "Nosotros/Nosotras: " +stem + "amos";
-            document.getElementById("practice-vos").textContent = "Vosotros/Vosotras: " +stem + "áis";
-            document.getElementById("practice-ellos").textContent = "Ellos: " +stem + "an";
+            let yoCheck = stem + "o";
+            let túCheck = stem + "as";
+            let élCheck = stem + "a";
+            let nosCheck = stem + "amos";
+            let vosCheck = stem + "áis";
+            let ellosCheck = stem + "an";
+
+
+            if(yoCheck === yoPracticeVar){
+                let x = document.getElementById("practice-yo");
+                x.textContent = "Yo: " + stem + "o";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-yo");
+                x.textContent = "Yo: " + stem + "o";
+                x.style.color = "red";
+                
+
+            }
+            if(túCheck === túPracticeVar){
+                let x = document.getElementById("practice-tú");
+                x.textContent = "Tú: " +stem + "as";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-tú");
+                x.textContent = "Tú: " +stem + "as";
+                x.style.color = "red";
+                
+
+            }
+            if(élCheck === élPracticeVar){
+                let x = document.getElementById("practice-él");
+                x.textContent = "Él: "+stem + "a";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-él");
+                x.textContent = "Él: "+stem + "a";
+                x.style.color = "red";
+                
+
+            }
+            if(nosCheck === nosPracticeVar){
+                let x = document.getElementById("practice-nos");
+                x.textContent = "Nosotros/Nosotras: "+stem + "amos";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-nos");
+                x.textContent = "Nosotros/Nosotras: "+stem + "amos";
+                x.style.color = "red";
+                
+
+            }
+            if(vosCheck === vosPracticeVar){
+                let x = document.getElementById("practice-vos");
+                x.textContent = "Vosotros/Vosotras: " +stem + "áis";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-vos");
+                x.textContent = "Vosotros/Vosotras: " +stem + "áis";
+                x.style.color = "red";
+                
+
+            }
+            if(ellosCheck === ellosPracticeVar){
+                let x = document.getElementById("practice-ellos");
+                x.textContent = "Ellos: " +stem + "an";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-ellos");
+                x.textContent = "Ellos: " +stem + "an";
+                x.style.color = "red";
+                
+
+            }
 
         }
 
     }
     else if(ending==="er"){
         if(document.getElementById("past-practice").checked){
-            document.getElementById("practice-yo").textContent = "Yo: " + stem + "í";
-            document.getElementById("practice-tú").textContent = "Tú: " + stem + "iste";
-            document.getElementById("practice-él").textContent = "Él: "+stem + "ió";
-            document.getElementById("practice-nos").textContent = "Nosotros/Nosotras: " + stem + "imos";
-            document.getElementById("practice-vos").textContent = "Vosotros/Vosotras: " + stem + "isteis";
-            document.getElementById("practice-ellos").textContent = "Ellos: " + stem + "ieron";
+            let yoCheck = stem + "í";
+            let túCheck = stem + "iste";
+            let élCheck = stem + "ió";
+            let nosCheck = stem + "imos";
+            let vosCheck = stem + "isteis";
+            let ellosCheck = stem + "ieron";
+
+            if(yoCheck === yoPracticeVar){
+                let x = document.getElementById("practice-yo");
+                x.textContent = "Yo: " + stem + "í";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-yo");
+                x.textContent = "Yo: " + stem + "í";
+                x.style.color = "red";
+                
+
+            }
+            if(túCheck === túPracticeVar){
+                let x = document.getElementById("practice-tú");
+                x.textContent = "Tú: " +stem + "iste";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-tú");
+                x.textContent = "Tú: " +stem + "iste";
+                x.style.color = "red";
+                
+
+            }
+            if(élCheck === élPracticeVar){
+                let x = document.getElementById("practice-él");
+                x.textContent = "Él: "+stem + "ió";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-él");
+                x.textContent = "Él: "+stem + "ió";
+                x.style.color = "red";
+                
+
+            }
+            if(nosCheck === nosPracticeVar){
+                let x = document.getElementById("practice-nos");
+                x.textContent = "Nosotros/Nosotras: "+stem + "imos";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-nos");
+                x.textContent = "Nosotros/Nosotras: "+stem + "imos";
+                x.style.color = "red";
+                
+
+            }
+            if(vosCheck === vosPracticeVar){
+                let x = document.getElementById("practice-vos");
+                x.textContent = "Vosotros/Vosotras: " +stem + "isteis";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-vos");
+                x.textContent = "Vosotros/Vosotras: " +stem + "isteis";
+                x.style.color = "red";
+                
+
+            }
+            if(ellosCheck === ellosPracticeVar){
+                let x = document.getElementById("practice-ellos");
+                x.textContent = "Ellos: " +stem + "ieron";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-ellos");
+                x.textContent = "Ellos: " +stem + "ieron";
+                x.style.color = "red";
+                
+
+            }
 
         }
         else{
-            document.getElementById("practice-yo").textContent = "Yo: " +stem + "o";
-            document.getElementById("practice-tú").textContent = "Tú: " +stem + "es";
-            document.getElementById("practice-él").textContent = "Él: "+stem + "e";
-            document.getElementById("practice-nos").textContent = "Nosotros/Nosotras: " +stem + "emos";
-            document.getElementById("practice-vos").textContent = "Vosotros/Vosotras: " +stem + "éis";
-            document.getElementById("practice-ellos").textContent = "Ellos: " +stem + "en";
+
+            let yoCheck = stem + "o";
+            let túCheck = stem + "es";
+            let élCheck = stem + "e";
+            let nosCheck = stem + "emos";
+            let vosCheck = stem + "éis";
+            let ellosCheck = stem + "en";
+
+            if(yoCheck === yoPracticeVar){
+                let x = document.getElementById("practice-yo");
+                x.textContent = "Yo: " + stem + "o";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-yo");
+                x.textContent = "Yo: " + stem + "o";
+                x.style.color = "red";
+                
+
+            }
+            if(túCheck === túPracticeVar){
+                let x = document.getElementById("practice-tú");
+                x.textContent = "Tú: " +stem + "es";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-tú");
+                x.textContent = "Tú: " +stem + "es";
+                x.style.color = "red";
+                
+
+            }
+            if(élCheck === élPracticeVar){
+                let x = document.getElementById("practice-él");
+                x.textContent = "Él: "+stem + "e";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-él");
+                x.textContent = "Él: "+stem + "e";
+                x.style.color = "red";
+                
+
+            }
+            if(nosCheck === nosPracticeVar){
+                let x = document.getElementById("practice-nos");
+                x.textContent = "Nosotros/Nosotras: "+stem + "emos";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-nos");
+                x.textContent = "Nosotros/Nosotras: "+stem + "emos";
+                x.style.color = "red";
+                
+
+            }
+            if(vosCheck === vosPracticeVar){
+                let x = document.getElementById("practice-vos");
+                x.textContent = "Vosotros/Vosotras: " +stem + "éis";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-vos");
+                x.textContent = "Vosotros/Vosotras: " +stem + "éis";
+                x.style.color = "red";
+                
+
+            }
+            if(ellosCheck === ellosPracticeVar){
+                let x = document.getElementById("practice-ellos");
+                x.textContent = "Ellos: " +stem + "en";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-ellos");
+                x.textContent = "Ellos: " +stem + "en";
+                x.style.color = "red";
+                
+
+            }
             
         }
 
@@ -134,25 +459,197 @@ function practice_problem(){
             document.getElementById("practice-vos").textContent = "Vosotros/Vosotras: " + stem + "isteis";
             document.getElementById("practice-ellos").textContent = "Ellos: " + stem + "ieron";
 
+            let yoCheck = stem + "í";
+            let túCheck = stem + "iste";
+            let élCheck = stem + "ió";
+            let nosCheck = stem + "imos";
+            let vosCheck = stem + "isteis";
+            let ellosCheck = stem + "ieron";
+
+            if(yoCheck === yoPracticeVar){
+                let x = document.getElementById("practice-yo");
+                x.textContent = "Yo: " + stem + "í";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-yo");
+                x.textContent = "Yo: " + stem + "í";
+                x.style.color = "red";
+                
+
+            }
+            if(túCheck === túPracticeVar){
+                let x = document.getElementById("practice-tú");
+                x.textContent = "Tú: " +stem + "iste";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-tú");
+                x.textContent = "Tú: " +stem + "iste";
+                x.style.color = "red";
+                
+
+            }
+            if(élCheck === élPracticeVar){
+                let x = document.getElementById("practice-él");
+                x.textContent = "Él: "+stem + "ió";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-él");
+                x.textContent = "Él: "+stem + "ió";
+                x.style.color = "red";
+                
+
+            }
+            if(nosCheck === nosPracticeVar){
+                let x = document.getElementById("practice-nos");
+                x.textContent = "Nosotros/Nosotras: "+stem + "imos";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-nos");
+                x.textContent = "Nosotros/Nosotras: "+stem + "imos";
+                x.style.color = "red";
+                
+
+            }
+            if(vosCheck === vosPracticeVar){
+                let x = document.getElementById("practice-vos");
+                x.textContent = "Vosotros/Vosotras: " +stem + "isteis";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-vos");
+                x.textContent = "Vosotros/Vosotras: " +stem + "isteis";
+                x.style.color = "red";
+                
+
+            }
+            if(ellosCheck === ellosPracticeVar){
+                let x = document.getElementById("practice-ellos");
+                x.textContent = "Ellos: " +stem + "ieron";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-ellos");
+                x.textContent = "Ellos: " +stem + "ieron";
+                x.style.color = "red";
+                
+
+            }
+
         }
         else{
-            document.getElementById("practice-yo").textContent = "Yo: " +stem + "o";
+            /*document.getElementById("practice-yo").textContent = "Yo: " +stem + "o";
             document.getElementById("practice-tú").textContent = "Tú: " +stem + "es";
             document.getElementById("practice-él").textContent = "Él: "+stem + "e";
             document.getElementById("practice-nos").textContent = "Nosotros/Nosotras: " +stem + "imos";
             document.getElementById("practice-vos").textContent = "Vosotros/Vosotras: " +stem + "ís";
-            document.getElementById("practice-ellos").textContent = "Ellos: " +stem + "en";
+            document.getElementById("practice-ellos").textContent = "Ellos: " +stem + "en";*/
+
+            let yoCheck = stem + "o";
+            let túCheck = stem + "es";
+            let élCheck = stem + "e";
+            let nosCheck = stem + "imos";
+            let vosCheck = stem + "ís";
+            let ellosCheck = stem + "en";
+
+            if(yoCheck === yoPracticeVar){
+                let x = document.getElementById("practice-yo");
+                x.textContent = "Yo: " + stem + "o";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-yo");
+                x.textContent = "Yo: " + stem + "o";
+                x.style.color = "red";
+                
+
+            }
+            if(túCheck === túPracticeVar){
+                let x = document.getElementById("practice-tú");
+                x.textContent = "Tú: " +stem + "es";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-tú");
+                x.textContent = "Tú: " +stem + "es";
+                x.style.color = "red";
+                
+
+            }
+            if(élCheck === élPracticeVar){
+                let x = document.getElementById("practice-él");
+                x.textContent = "Él: "+stem + "e";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-él");
+                x.textContent = "Él: "+stem + "e";
+                x.style.color = "red";
+                
+
+            }
+            if(nosCheck === nosPracticeVar){
+                let x = document.getElementById("practice-nos");
+                x.textContent = "Nosotros/Nosotras: "+stem + "imos";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-nos");
+                x.textContent = "Nosotros/Nosotras: "+stem + "imos";
+                x.style.color = "red";
+                
+
+            }
+            if(vosCheck === vosPracticeVar){
+                let x = document.getElementById("practice-vos");
+                x.textContent = "Vosotros/Vosotras: " +stem + "ís";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-vos");
+                x.textContent = "Vosotros/Vosotras: " +stem + "ís";
+                x.style.color = "red";
+                
+
+            }
+            if(ellosCheck === ellosPracticeVar){
+                let x = document.getElementById("practice-ellos");
+                x.textContent = "Ellos: " +stem + "en";
+                x.style.color = "green";
+
+            }
+            else{
+                let x = document.getElementById("practice-ellos");
+                x.textContent = "Ellos: " +stem + "en";
+                x.style.color = "red";
+                
+
+            }
             
         }
 
     }
     else{
-            document.getElementById("practice-yo").textContent += stem + "invalid input";
-            document.getElementById("practice-tú").textContent += stem + "invalid input";
-            document.getElementById("practice-él").textContent += stem + "invalid input";
-            document.getElementById("practice-nos").textContent += stem + "invalid input";
-            document.getElementById("practice-vos").textContent += stem + "invalid input";
-            document.getElementById("practice-ellos").textContent += stem + "invalid input";
+            document.getElementById("practice-yo").textContent = stem + "invalid input";
+            document.getElementById("practice-tú").textContent = stem + "invalid input";
+            document.getElementById("practice-él").textContent = stem + "invalid input";
+            document.getElementById("practice-nos").textContent = stem + "invalid input";
+            document.getElementById("practice-vos").textContent = stem + "invalid input";
+            document.getElementById("practice-ellos").textContent = stem + "invalid input";
 
     }
 }
