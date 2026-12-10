@@ -547,12 +547,6 @@ function practice_problem(){
 
         }
         else{
-            /*document.getElementById("practice-yo").textContent = "Yo: " +stem + "o";
-            document.getElementById("practice-tú").textContent = "Tú: " +stem + "es";
-            document.getElementById("practice-él").textContent = "Él: "+stem + "e";
-            document.getElementById("practice-nos").textContent = "Nosotros/Nosotras: " +stem + "imos";
-            document.getElementById("practice-vos").textContent = "Vosotros/Vosotras: " +stem + "ís";
-            document.getElementById("practice-ellos").textContent = "Ellos: " +stem + "en";*/
 
             let yoCheck = stem + "o";
             let túCheck = stem + "es";

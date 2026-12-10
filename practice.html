@@ -21,7 +21,7 @@
     <div id = "student-container">
         <h3>What verb do you want to pratice?</h3>
         <p>What tense would you like to practice?</p>
-        <label>Past</label><input type = "radio" id ="past-practice" name="type"></label>
+        <label>Preterite</label><input type = "radio" id ="past-practice" name="type"></label>
         <label>Present</label><input type = "radio" id ="present-practice" name="type"></label>
         <ul id = "practice-list">
             <li id ="practice-infinitive">Infinitive: <input id = "practice-infi-input"></li>
@@ -36,7 +36,7 @@
     </div>
     <div id = "answer-container">
         <h3>Check You answers!</h3>
-        <button onclick = "practice_problem()">Show Answers</button>
+        <button onclick = "practice_problem()">Check Answers</button>
             <ul id = "show-list">
             <li id = "practice-yo">Yo:  </li>
             <li id="practice-tú">Tú: </li>
@@ -45,8 +45,16 @@
             <li id="practice-vos">Vosotros/Vosotras: </li>
             <li id="practice-ellos">Ellos/Ellas/Ustedes: </li>
         </ul>
+
     </div>
     </div>
+    <div id = "practice-instructions">
+            <h2>Instructions</h2>
+            <p>Click if you want to study Preterite or present tense, then type in the infinitive you want to test your knowledge of!</p>
+            <p>Type in what you think the conjugations are for that verb and then click show answer to see if you got them right or not</p>
+            <p>If you got the conjugation right the answer will be green, if you got it wrong it will be red</p>
+            <p>IMPORTANT!!! Keep capitalization the same with your infinitive and conjugations! For example if the infinitive starts with a capital letter then type in all the conjugations with that same capital letter!</p>
+        </div>
     
 </body>
 <footer> 

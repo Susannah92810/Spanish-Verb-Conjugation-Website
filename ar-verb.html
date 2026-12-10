@@ -17,10 +17,14 @@
             </ul>
     </nav>
     <h1>AR Ending Verbs!</h1>
+    <!-- Define parent div -->
     <div id = "ar-parent-container">
+        <!-- Define first child div -->
     <div id = "ar-present-container">
     <h2>Present tense</h2>
+    <!-- Present tense input box with button that will perform the preffered function when clicked-->
     <p>Infinitive: <input id = "ar-present-input"> <button id = "ar-present-button" onclick="ar_present()">Conjugate!</button></p>
+    <!-- Output list -->
     <div id ="ar-present-output">
         <ul id = "ar-present-list">
             <li id = "ar-present-yo">Yo: </li>
@@ -33,7 +37,7 @@
     </div>
     </div>
     <div id = "ar-past-container">
-    <h2>Past Tense</h2>
+    <h2>Preterite Tense</h2>
     <p>Infinitive: <input id = "ar-past-input"> <button id = "ar-past-button" onclick = "ar_past()">Conjugate!</button></p>
         <div id ="ar-past-output">
         <ul id = "ar-past-list">
@@ -46,6 +50,14 @@
         </ul>
     </div>
     </div>
+    </div>
+    <div id = "ar-instructions">
+        <h2>Instructions</h2>
+        <p>The way that ar-verb conjugations work is that you replace the last two letters of the word(ar) with the appropriate ending for the subject of the sentence</p>
+        <p>The endings are shown by the following table</p>
+        <img src= ar-table.png width = "300" height="150">
+        <p>Type in the infinitive of the verb you want to conjugate then press the button, watch how all the conjugations work!</p>
+        <p><a href = "https://www.youtube.com/watch?v=8bdv7LVlfoI" target = "_blank"> Link to where the image is from</a></p>
 
     </div>
 </body>
