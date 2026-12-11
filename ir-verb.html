@@ -18,11 +18,15 @@
             </ul>
     </nav>
     <h1>IR Ending Verbs!</h1>
+    <!-- define parent div -->
     <div id = "ir-parent-container">
+        <!-- Define first child div -->
     <div id = "ir-present-container">
     <h2>Present tense</h2>
+    <!-- Input box and button with onlick function -->
     <p>Infinitive: <input id = "ir-present-input"> <button id = "ir-present-button" onclick = "ir_present()">Conjugate!</button></p>
     <div id ="ir-present-output">
+        <!-- Output list -->
         <ul id = "ir-present-list">
             <li id = "ir-present-yo">Yo: </li>
             <li id="ir-present-tú">Tú: </li>
@@ -33,10 +37,13 @@
         </ul>
     </div>
     </div>
+    <!-- Define second child div -->
     <div id = "ir-past-container">
     <h2>Preterite Tense</h2>
+    <!-- Input box and button with onlick function -->
     <p>Infinitive: <input id = "ir-past-input"> <button id = "ir-past-button" onclick = "ir_past()">Conjugate!</button></p>
         <div id ="ir-past-output">
+            <!-- Output list -->
         <ul id = "ir-past-list">
             <li id ="ir-past-yo">Yo: </li>
             <li id="ir-past-tú">Tú: </li>
@@ -49,18 +56,22 @@
     </div>
 
     </div>
+    <!-- Instructions div, placed outside of the parent div -->
     <div id = "ir-instructions">
         <h2>Instructions</h2>
         <p>The way that ir-verb(and er in fact) conjugations work is that you replace the last two letters of the word(ar) with the appropriate ending for the subject of the sentence</p>
         <p>The endings are shown by the following table</p>
+        <!-- ierTable table image with size specs -->
         <img src= ierTable.png width = "300" height="150">
         <p>IMPORTANT!!! In present tense nosotros the ending is slightly different! It starts with an i for ir-verbs</p>
         <p>Type in the infinitive of the verb you want to conjugate then press the button, watch how all the conjugations work!</p>
+        <!-- Link youtube video where image is from to credit source -->
         <p><a href = "https://www.youtube.com/watch?v=lAVJbtIA8Qs" target = "_blank"> Link to where the image is from</a></p>
     </div>
     
 </body>
 <footer> 
+    <!-- Link javascript file -->
     <script src="functions.js"></script>
 </footer>
 </html>

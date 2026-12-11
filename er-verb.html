@@ -17,11 +17,15 @@
             </ul>
     </nav>
     <h1>ER Ending Verbs!</h1>
+    <!-- Define parent divr -->
     <div id = "er-parent-container">
+        <!-- Define first child div -->
     <div id = "er-present-container">
     <h2>Present tense</h2>
+    <!-- Input box and button with specific onclick function -->
     <p>Infinitive: <input id = "er-present-input"> <button id = "er-present-button" onclick = "er_present()">Conjugate!</button></p>
     <div id ="er-present-output">
+        <!-- Output list -->
         <ul id = "er-present-list">
             <li id ="er-present-yo">Yo: </li>
             <li id="er-present-tú">Tú: </li>
@@ -32,10 +36,12 @@
         </ul>
     </div>
     </div>
+    <!-- Define second child div -->
     <div id = "er-past-container">
     <h2>Preterite Tense</h2>
     <p>Infinitive: <input id = "er-past-input"> <button id = "er-past-button" onclick = "er_past()">Conjugate!</button></p>
         <div id ="er-past-output">
+            <!-- Output list -->
         <ul id = "er-past-list">
             <li id ="er-past-yo">Yo: </li>
             <li id="er-past-tú">Tú: </li>
@@ -49,18 +55,22 @@
 
 
     </div>
+    <!-- Define instructions div outside of parent div -->
     <div id = "er-instructions">
         <h2>Instructions</h2>
         <p>The way that er-verb(and ir in fact) conjugations work is that you replace the last two letters of the word(ar) with the appropriate ending for the subject of the sentence</p>
         <p>The endings are shown by the following table</p>
+        <!-- ierTable image with size specifications -->
         <img src= ierTable.png width = "300" height="150">
         <p>IMPORTANT!!! In present tense nosotros the ending is slightly different! It starts with an e for er-verbs</p>
         <p>Type in the infinitive of the verb you want to conjugate then press the button, watch how all the conjugations work!</p>
+        <!-- Link video that image is from for credit purposes -->
         <p><a href = "https://www.youtube.com/watch?v=lAVJbtIA8Qs" target = "_blank"> Link to where the image is from</a></p>
     </div>
     
 </body>
 <footer> 
+    <!-- Link javscript function -->
     <script src="functions.js"></script>
 </footer>
 </html>

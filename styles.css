@@ -1,32 +1,38 @@
 /* Styling file */
-/*#86576B
+/*Colors used: #86576B
 #DBCFD1
 #8A7C9D
 #F6E9DA
 #D0D7E4
 #7C8858*/
 
-
+/* body styling rule */
 body {
+    /* How tall the lines can be */
     line-height: 2;
 }
 
+/* p elements */
 p {
+    /* Define color */
     color: #F6E9DA;
 }
 
+/* List elements */
 li {
     color: #F6E9DA;
 }
 
+/* html files */
 html {
+    /* Defin background color */
     background-color: #D0D7E4;
 }
-
+/* h2 elements */
 h2 {
     color: #F6E9DA;
 }
-
+/* h1 elements */
 h1 {
     color: navy;
     text-align: center;
@@ -80,45 +86,53 @@ cursor is hovering over */
     /* No border for last item */
     border-right: none;
 }
-
+/* Instructions class */
 .instructions {
+    /* Border color and size */
     border: 2px solid black;
     background-color: #8A7C9D;
+    /* Round edges */
     border-radius: 10px;
 }
+/* Quote class */
 .quote {
     border: 2px solid black;
     background-color: #86576B;
     border-radius: 10px;
+    /* space between element and anything above it */
     margin-top: 20px;
+    /* align all text inside to the center */
     text-align: center;
 }
-
+/* otherSources class */
 .otherSources{
     border: 2px solid black;
     background-color: #7C8858;
     border-radius: 10px;
     margin-top: 20px;
     text-align: center;
-    /*width: 50%;*/
 }
 
-/* parents div element class */
+/* ar parents id */
 #ar-parent-container {
     /* Sets grid layout */
     display: flex;
 }
-
+/* ar child id */
 #ar-past-container {
     background-color: #86576B;
     border: 2px solid black;
     border-radius: 10px;
+    /* Sets width */
     width: 40%;
+    /* Sets height */
     height: 350px;
+    /* Sets space inside if element */
     margin: 20px;
+    /* Sets place in grid layout */
     flex: 1;
 }
-
+/* ar child id */
 #ar-present-container {
     background-color: #8A7C9D;
     border: 2px solid black;
@@ -129,11 +143,12 @@ cursor is hovering over */
     flex: 1;
 }
 
+/* er parent id */
 #er-parent-container {
     /* Sets grid layout */
     display: flex;
 }
-
+/* er child id */
 #er-past-container {
     background-color: #86576B;
     border: 2px solid black;
@@ -143,7 +158,7 @@ cursor is hovering over */
     margin: 20px;
     flex: 1;
 }
-
+/* er child id*/
 #er-present-container {
     background-color: #8A7C9D;
     border: 2px solid black;
@@ -153,12 +168,12 @@ cursor is hovering over */
     margin: 20px;
     flex: 1;
 }
-
+/* ir parent id */
 #ir-parent-container {
     /* Sets grid layout */
     display: flex;
 }
-
+/* ir child id */
 #ir-past-container {
     background-color: #86576B;
     border: 2px solid black;
@@ -168,7 +183,7 @@ cursor is hovering over */
     margin: 20px;
     flex: 1;
 }
-
+/* ir child id */
 #ir-present-container {
     background-color: #8A7C9D;
     border: 2px solid black;
@@ -178,11 +193,11 @@ cursor is hovering over */
     margin: 20px;
     flex: 1;
 }
-
+/* pratice parent id */
 #all-parent-container {
  display: flex;
 }
-
+/* practice child id */
 #student-container {
     background-color: #86576B;
     border: 2px solid black;
@@ -192,6 +207,7 @@ cursor is hovering over */
     margin: 20px;
     flex: 1;
 }
+/* practce child id */
 #answer-container{
     background-color: #8A7C9D;
     border: 2px solid black;
@@ -201,12 +217,12 @@ cursor is hovering over */
     margin: 20px;
     flex: 1;
 }
-
+/* link elements */
 a {
     text-decoration: none;
     color: navy;
 }
-
+/* ar instructions id */
 #ar-instructions{
     background-color: #7C8858;
     border: 2px solid black;
@@ -217,6 +233,7 @@ a {
     margin-inline: auto;
     text-align: center;
 }
+/* er instructions id */
 #er-instructions{
     background-color: #7C8858;
     border: 2px solid black;
@@ -227,6 +244,7 @@ a {
     margin-inline: auto;
     text-align: center;
 }
+/* ir instructions id */
 #ir-instructions{
     background-color: #7C8858;
     border: 2px solid black;
@@ -237,7 +255,7 @@ a {
     margin-inline: auto;
     text-align: center;
 }
-
+/* practice instructions id */
 #practice-instructions{
     background-color: #7C8858;
     border: 2px solid black;
@@ -245,14 +263,15 @@ a {
     height: 300px;
     margin: 20px;
     width: 100%; 
-     margin-inline: auto; 
+    /* Auto adjust element to center of page */
+    margin-inline: auto; 
     text-align: center;
 }
-
+/* h3 elements */
 h3{
     color: #F6E9DA;
 }
-
+/* Label elements */
 label{
     color: #F6E9DA;
 }

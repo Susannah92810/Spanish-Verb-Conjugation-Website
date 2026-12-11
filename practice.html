@@ -17,13 +17,17 @@
             </ul>
     </nav>
     <h1>Practice!</h1>
+    <!-- Define parent container -->
     <div id = "all-parent-container">
+     <!-- define first child div -->
     <div id = "student-container">
         <h3>What verb do you want to pratice?</h3>
         <p>What tense would you like to practice?</p>
+        <!-- radio buttons for two diff types of conjugations -->
         <label>Preterite</label><input type = "radio" id ="past-practice" name="type"></label>
         <label>Present</label><input type = "radio" id ="present-practice" name="type"></label>
         <ul id = "practice-list">
+            <!-- List of user inputs for javascript to pull on -->
             <li id ="practice-infinitive">Infinitive: <input id = "practice-infi-input"></li>
             <li id = "practice-yo-1">Yo: <input id = "practice-yo-input"> </li>
             <li id="practice-tú-1">Tú: <input id = "practice-tú-input"></li>
@@ -34,8 +38,10 @@
         </ul>
         
     </div>
+    <!-- Define second child div -->
     <div id = "answer-container">
         <h3>Check You answers!</h3>
+        <!-- Buton with onclick function -->
         <button onclick = "practice_problem()">Check Answers</button>
             <ul id = "show-list">
             <li id = "practice-yo">Yo:  </li>
@@ -48,7 +54,9 @@
 
     </div>
     </div>
+    <!-- Define second child div -->
     <div id = "practice-instructions">
+        <!-- Instructions text -->
             <h2>Instructions</h2>
             <p>Click if you want to study Preterite or present tense, then type in the infinitive you want to test your knowledge of!</p>
             <p>Type in what you think the conjugations are for that verb and then click show answer to see if you got them right or not</p>
@@ -58,6 +66,7 @@
     
 </body>
 <footer> 
+    <!-- Link javascript file -->
     <script src="functions.js"></script>
 </footer>
 </html>
