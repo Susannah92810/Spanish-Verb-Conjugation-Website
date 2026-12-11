@@ -677,12 +677,12 @@ function practice_problem(){
     //If ending does not match up with any verb ending
     else{
         //Output everying as invalid input
-            document.getElementById("practice-yo").textContent = stem + "invalid input";
-            document.getElementById("practice-tú").textContent = stem + "invalid input";
-            document.getElementById("practice-él").textContent = stem + "invalid input";
-            document.getElementById("practice-nos").textContent = stem + "invalid input";
-            document.getElementById("practice-vos").textContent = stem + "invalid input";
-            document.getElementById("practice-ellos").textContent = stem + "invalid input";
+            document.getElementById("practice-yo").textContent = "invalid input";
+            document.getElementById("practice-tú").textContent = "invalid input";
+            document.getElementById("practice-él").textContent = "invalid input";
+            document.getElementById("practice-nos").textContent = "invalid input";
+            document.getElementById("practice-vos").textContent = "invalid input";
+            document.getElementById("practice-ellos").textContent ="invalid input";
 
     }
 }
